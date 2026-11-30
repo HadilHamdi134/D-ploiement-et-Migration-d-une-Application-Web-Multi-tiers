@@ -1,0 +1,20 @@
+
+#!/bin/bash
+
+# Mise à jour des paquets
+sudo apt-get update -y
+
+# Installation de Nginx
+sudo apt-get install nginx -y
+
+# Activation du serveur
+sudo systemctl enable nginx
+sudo systemctl start nginx
+
+# Copie de l'application
+sudo cp -r /vagrant/app/* /var/www/html/
+
+echo "Installation terminee !"
+
+
+// Ce script va installer automatiquement le serveur Web Nginx dans Ubuntu.
