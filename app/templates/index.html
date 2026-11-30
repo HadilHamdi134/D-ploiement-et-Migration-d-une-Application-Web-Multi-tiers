@@ -1,15 +1,15 @@
-﻿
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <title>Mon projet DevOps</title>
-</head>
-<body>
-    <h1>Bienvenue dans mon projet DevOps ! ({{ host }})</h1>
-    <p>
-        Cette application fonctionne
-        dans une machine virtuelle Ubuntu.
-    </p>
+﻿<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Mini-projet Cloud</title></head>
+<body style="font-family:Arial;max-width:600px;margin:40px auto">
+  <h1>Mini-projet Virtualisation et Cloud</h1>
+  <p><b>Serveur web :</b> {{ host }}<br>
+     <b>Base de données :</b> {{ db_host }}</p>
+  <h2>Étudiants</h2>
+  {% if error %}
+    <p style="color:red">Erreur base de données : {{ error }}</p>
+  {% else %}
+    <ul>{% for e in etudiants %}<li>{{ e[0] }} - {{ e[1] }}</li>{% endfor %}</ul>
+  {% endif %}
 </body>
 </html>
