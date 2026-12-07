@@ -1,7 +1,9 @@
 .vagrant/
 node_modules/
 *.pem
+*.key
 *.log
 .env
+*.env
 __pycache__/
 venv/
