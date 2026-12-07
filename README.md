@@ -15,7 +15,7 @@ PC -> http://localhost:8080                Internet -> IGW -> VPC 10.0.0.0/16
     MySQL :3306
 ```
 
-Schéma détaillé de l'architecture locale : `docs/schema-local.png` (source modifiable : `docs/schema-local.drawio`).
+Schéma détaillé de l'architecture locale : ` /schema-local.png` (source modifiable : ` /schema-local.drawio`).
 
 Le **même script** `scripts/setup-web.sh` déploie le serveur web en local et sur AWS : seules les variables changent.
 
@@ -26,7 +26,7 @@ scripts/setup-db.sh    VM db : installe MySQL, crée la base et l'utilisateur (l
 scripts/setup-web.sh   VM web / EC2 : Nginx + Node.js + service systemd webapp
 db/schema.sql          schéma + 3 tâches initiales (idempotent)
 db/tasksdb_dump.sql    export mysqldump de la base locale, importé dans RDS
-docs/                  schéma d'architecture (.drawio et .png)
+ /                  schéma d'architecture (.drawio et .png)
 Le rapport/            rapport .docx
 preuves/               preuves de l'étape précédente
 ```
