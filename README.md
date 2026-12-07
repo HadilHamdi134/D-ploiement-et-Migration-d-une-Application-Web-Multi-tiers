@@ -2,7 +2,7 @@
 
 Migration d'une application web **Node.js + Nginx + MySQL** d'un environnement local (VirtualBox + Vagrant, 2 VM) vers **AWS** (VPC, EC2, RDS MySQL, Security Groups).
 
-Équipe : Hadil et Wejdene.
+Équipe : Hadil Hamdi et Wejdene Saghroun .
 
 ## Architecture
 
