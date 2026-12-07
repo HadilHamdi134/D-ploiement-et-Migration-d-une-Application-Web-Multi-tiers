@@ -31,19 +31,6 @@ Le rapport/            rapport .docx
 preuves/               preuves de l'étape précédente
 ```
 
-### Variables de `scripts/setup-web.sh`
-
-| Variable | Local (défaut) | AWS | Rôle |
-|---|---|---|---|
-| `DB_HOST` | `192.168.56.11` | `<ENDPOINT_RDS>` | adresse de la base |
-| `DB_USER` | `appuser` | `appuser` | utilisateur applicatif |
-| `DB_PASSWORD` | mot de passe de démonstration (voir `scripts/setup-db.sh`) | `<MOT_DE_PASSE_APPUSER>`, **obligatoire** | si `DB_HOST` n'est pas la base locale et que `DB_PASSWORD` est absent, le script s'arrête |
-| `DB_NAME` | `tasksdb` | `tasksdb` | nom de la base |
-| `DB_SSL` | `true` | `true` | connexion chiffrée (TLS) vers MySQL / RDS |
-| `ENV_NAME` | `LOCAL-VirtualBox` | `AWS-EC2` | texte affiché sur la page |
-| `APP_SRC` | `/vagrant/app` | `$HOME/mini-projet-cloud/app` | dossier de l'application à déployer |
-
-Le script est **idempotent** : on peut le relancer sans danger.
 
 ---
 
