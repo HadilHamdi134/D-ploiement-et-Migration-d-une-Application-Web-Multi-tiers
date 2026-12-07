@@ -1,0 +1,17 @@
+{
+  "name": "mini-projet-cloud",
+  "version": "1.0.0",
+  "description": "Mini-projet Virtualisation et Cloud : application Node.js + MySQL (local VirtualBox puis AWS)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7"
+  }
+}

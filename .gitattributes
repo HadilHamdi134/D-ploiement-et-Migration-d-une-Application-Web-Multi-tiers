@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.sql text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+Vagrantfile text eol=lf
+*.png binary
+*.pem binary
