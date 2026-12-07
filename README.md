@@ -22,7 +22,9 @@ Vagrantfile
 app/      server.js, package.json
 db/       schema.sql, tasksdb_dump.sql (export de la base locale)
 scripts/  setup-db.sh, setup-web.sh
-docs/     rapport, schemas, captures
+docs/     schema-local.drawio et .png (architecture locale a 2 VM)
+Le rapport/   rapport .docx
+preuves/  preuves de l'etape precedente (captures, exports)
 ```
 
 ## 1. Local (VirtualBox + Vagrant)

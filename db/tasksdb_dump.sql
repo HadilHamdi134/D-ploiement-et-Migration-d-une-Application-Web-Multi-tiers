@@ -44,7 +44,7 @@ CREATE TABLE `tasks` (
 
 LOCK TABLES `tasks` WRITE;
 /*!40000 ALTER TABLE `tasks` DISABLE KEYS */;
-INSERT INTO `tasks` VALUES (1,'Installer VirtualBox et Vagrant','2026-12-06 23:45:02'),(2,'Créer la VM locale','2026-12-06 23:45:02'),(3,'Migrer vers AWS','2026-12-06 23:45:02');
+INSERT INTO `tasks` VALUES (1,'Installer VirtualBox et Vagrant','2026-12-07 00:19:49'),(2,'Créer la VM locale','2026-12-07 00:19:49'),(3,'Migrer vers AWS','2026-12-07 00:19:49');
 /*!40000 ALTER TABLE `tasks` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -57,4 +57,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-06 23:50:27
+-- Dump completed on 2026-12-07  0:46:57
